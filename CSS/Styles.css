@@ -132,7 +132,7 @@ body {
   display: inline-block;
 
   /* Gradient shimmer effect */
-  background: linear-gradient(90deg, #05460b, #16c40f, #05460b);
+  background: linear-gradient(90deg, #05460b);
   background-size: 200% auto;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
